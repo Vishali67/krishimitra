@@ -24,3 +24,15 @@ frontend/dist/
 # OS
 .DS_Store
 Thumbs.db
+
+venv/
+backend/venv/
+ml/datasets/
+ml/trained_models/
+*.h5
+*.pkl
+__pycache__/
+*.pyc
+.env
+node_modules/
+frontend/dist/
