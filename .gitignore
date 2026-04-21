@@ -1,0 +1,26 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.env.local
+
+# ML model files (too large for git)
+backend/app/models/*.pkl
+backend/app/models/*.h5
+backend/app/models/*.json
+ml/trained_models/
+ml/datasets/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# VS Code
+.vscode/settings.json
+
+# OS
+.DS_Store
+Thumbs.db
